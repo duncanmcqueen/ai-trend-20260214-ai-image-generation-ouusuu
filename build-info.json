@@ -1,0 +1,52 @@
+{
+  "trend": {
+    "topic": "AI Image Generation",
+    "keywords": [
+      "stable diffusion",
+      "comfyui",
+      "ai art"
+    ],
+    "interest_score": 82,
+    "source": "X trend analysis",
+    "feasibility": {
+      "feasible": false,
+      "score": 16.4,
+      "reasons": []
+    }
+  },
+  "app_idea": {
+    "name": "PromptCraft",
+    "description": "AI image generator with prompt enhancement",
+    "features": [
+      "Text-to-image",
+      "Prompt optimization",
+      "Gallery"
+    ],
+    "tech_stack": [
+      "Python",
+      "ComfyUI API",
+      "Flask"
+    ],
+    "type": "web_app"
+  },
+  "project": {
+    "project_dir": "/home/dietpi/.openclaw/ws-trend-hunter/projects/2026-02-14-ai-image-generation",
+    "project_name": "2026-02-14-ai-image-generation",
+    "app_idea": {
+      "name": "PromptCraft",
+      "description": "AI image generator with prompt enhancement",
+      "features": [
+        "Text-to-image",
+        "Prompt optimization",
+        "Gallery"
+      ],
+      "tech_stack": [
+        "Python",
+        "ComfyUI API",
+        "Flask"
+      ],
+      "type": "web_app"
+    }
+  },
+  "timestamp": "2026-02-14T02:01:01.283114"
+}
